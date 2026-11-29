@@ -91,7 +91,7 @@ export function SushiGo() {
                   key="v"
                   className="absolute inset-y-0 left-1/2 block aspect-9/16 h-full -translate-x-1/2 border-0"
                   src={src}
-                  title="Film SushiGO z fanpage'a Sushi dla Ciebie"
+                  title="Film SushiGO z fanpage'a Sushi Sensei"
                   allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
                   allowFullScreen
                   initial={{ opacity: 0 }}

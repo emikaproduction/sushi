@@ -48,9 +48,9 @@ export function Nav() {
       )}
     >
       <div className={cx(wrap, 'flex h-(--nav-h) items-center justify-between gap-5')}>
-        <a href="#top" className="inline-flex items-center gap-2.5 font-brand text-[22px] leading-none tracking-[.02em] text-red uppercase" aria-label="Sushi dla Ciebie — początek strony">
+        <a href="#top" className="inline-flex items-center gap-2.5 font-brand text-[22px] leading-none tracking-[.02em] text-red uppercase" aria-label="Sushi Sensei — początek strony">
           <img src={`${IMG}logo-mark-96.webp`} alt="" width="40" height="40" className="size-10 object-contain" />
-          <span className="max-sm:hidden">Sushi dla Ciebie</span>
+          <span className="max-sm:hidden">Sushi Sensei</span>
         </a>
         <nav className="flex gap-[26px] text-sm font-medium uppercase max-lg:gap-[18px] max-md:hidden" aria-label="Główna nawigacja">
           {NAV_LINKS.map(([href, text]) => (
@@ -195,7 +195,7 @@ export function Hero() {
         </motion.span>
         <h1 className="grid justify-items-center gap-[.08em] font-brand leading-[.8] whitespace-nowrap uppercase">
           <SplitText text="Sushi" className="text-[clamp(96px,34vw,270px)] tracking-[.02em] text-red" delay={D + 0.25} />
-          <SplitText text="dla Ciebie" className="text-[clamp(36px,11vw,112px)] tracking-[.02em] text-ink" delay={D + 0.55} />
+          <SplitText text="Sensei" className="text-[clamp(36px,11vw,112px)] tracking-[.02em] text-ink" delay={D + 0.55} />
         </h1>
         <motion.p className="max-w-[480px] text-ink-soft" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: D + 1.1, duration: 0.8, ease }}>
           Przeżyj z nami swoją azjatycką przygodę. Każdy zestaw robimy od podstaw — świeży, ręcznie zwijany, gotowy do odbioru lub dostawy.

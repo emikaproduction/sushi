@@ -29,7 +29,7 @@ function Reel({ id, i }: { id: string; i: number }) {
             key="v"
             className="block size-full border-0"
             src={src}
-            title={`Film z fanpage'a Sushi dla Ciebie #${i + 1}`}
+            title={`Film z fanpage'a Sushi Sensei #${i + 1}`}
             allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
             allowFullScreen
             initial={{ opacity: 0 }}

@@ -1,4 +1,4 @@
-# Sushi dla Ciebie — strona www
+# Sushi Sensei — strona www
 
 Vite + React + TypeScript + [Motion](https://motion.dev) (`motion/react`). Design: ciemne bordo, czerwień, Anton (na bazie `../sushi-v1`).
 

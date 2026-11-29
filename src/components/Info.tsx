@@ -194,12 +194,12 @@ export function Footer() {
             </motion.div>
           </div>
           <span className="mt-[.32em] block font-brand text-[clamp(42px,10.6vw,134px)] leading-[.8] tracking-[.02em] whitespace-nowrap text-ink uppercase" style={{ textShadow: SHADOW_W2 }}>
-            <SplitText text="dla Ciebie" inView delay={0.25} />
+            <SplitText text="Sensei" inView delay={0.25} />
           </span>
         </motion.div>
       </div>
       <div className={cx(wrap, 'mt-6 flex flex-wrap justify-between gap-4 text-xs tracking-[.06em] text-ink-soft uppercase')}>
-        <span>© {YEAR} Sushi dla Ciebie · {CONTACT.street}, {CONTACT.city}</span>
+        <span>© {YEAR} Sushi Sensei · {CONTACT.street}, {CONTACT.city}</span>
         <nav className="flex flex-wrap gap-5 [&_a:hover]:text-red" aria-label="Media społecznościowe">
           <a href={CONTACT.facebook} target="_blank" rel="noreferrer">Facebook</a>
           <a href={CONTACT.instagram} target="_blank" rel="noreferrer">Instagram</a>
